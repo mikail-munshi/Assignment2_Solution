@@ -40,7 +40,7 @@ This repository holds my personal solutions to problems I solved on HackerRank. 
 ## 📂 Project Structure
 
 ```text
-Assignment2_Solutions/
+Assignment2_Solution/
 ├── Can_Go_Again.cpp        # Bellman-Ford + negative cycle detection
 ├── Cycle_of_Edges.cpp      # Disjoint Set Union (DSU)
 ├── Shortest_Distance.cpp   # Floyd-Warshall all-pairs shortest path
