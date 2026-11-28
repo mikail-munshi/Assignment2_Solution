@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 HackerRank Problem Solving (C++)
+#  HackerRank Problem Solving (C++)
 
 A collection of my recent problem-solving practice codes, solved on **HackerRank** using C++, focused on graph algorithms and Data Structures & Algorithms fundamentals.
 
@@ -17,7 +17,7 @@ A collection of my recent problem-solving practice codes, solved on **HackerRank
 
 This repository holds my personal solutions to problems I solved on HackerRank. Each source file is named after the problem it solves. These are practice codes written to strengthen my grasp of core algorithms such as shortest paths, cycle detection, and disjoint sets.
 
-### ✨ Key Features
+### Key Features
 
 - **Shortest Path Algorithms:** Bellman-Ford (with negative cycle detection) and Floyd-Warshall (all-pairs shortest path).
 - **Disjoint Set Union (DSU):** Path compression with union by size for fast cycle detection.
@@ -26,7 +26,7 @@ This repository holds my personal solutions to problems I solved on HackerRank. 
 
 ---
 
-## 🧩 Problems Solved
+## Problems Solved
 
 | Problem | File | Approach | Time Complexity |
 |---------|------|----------|-----------------|
